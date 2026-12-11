@@ -1,9 +1,9 @@
 Package: mndw
-Version: 0.4.3
+Version: 0.5.0
 Section: web
 Architecture: mipsel-3.4
 Depends: ttyd, wget-ssl
-Filename: mndw_0.4.3_mipsel-3.4.ipk
-Size: 5227713
-SHA256sum: 12b1add5c6e1679e2b031f6190f6c33cfff08882fdb918a0a6e78d31a1faa74a
+Filename: mndw_0.5.0_mipsel-3.4.ipk
+Size: 5648510
+SHA256sum: de9b58f7fba5dff2affa29c9223359b0003d06a42bd51543f11d88441b45af23
 Description: Modular plugin-based dashboard served by mndwd.
