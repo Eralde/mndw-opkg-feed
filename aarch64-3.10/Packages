@@ -1,9 +1,9 @@
 Package: mndw
-Version: 0.6.1
+Version: 0.7.0
 Section: web
 Architecture: aarch64-3.10
 Depends: ttyd, wget-ssl
-Filename: mndw_0.6.1_aarch64-3.10.ipk
-Size: 5738110
-SHA256sum: 9f4e3e75c42890844d7b36eb9bd293fe24f553c6102283b429187e9a1ba2379a
+Filename: mndw_0.7.0_aarch64-3.10.ipk
+Size: 5804013
+SHA256sum: b6372226cc83694d6bd549721a0f6c19e9f6afa1d1ca25e94ca1eb19aed18f78
 Description: Modular plugin-based dashboard served by mndwd.
