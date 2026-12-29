@@ -1,9 +1,9 @@
 Package: mndw
-Version: 0.8.2
+Version: 0.8.3
 Section: web
 Architecture: mips-3.4
 Depends: ca-bundle, ttyd, wget-ssl
-Filename: mndw_0.8.2_mips-3.4.ipk
-Size: 6204104
-SHA256sum: 5b01491c18e0ccc72ea4e61dfc61800be73a7649e65b2e31b0d4ad3c7e2b13d7
+Filename: mndw_0.8.3_mips-3.4.ipk
+Size: 6203980
+SHA256sum: 1ef699d8580f1894a0ed53c119da13d979f76539d34f9ca7f86917543efea5df
 Description: Modular plugin-based dashboard served by mndwd.

@@ -1,9 +1,9 @@
 Package: mndw
-Version: 0.8.2
+Version: 0.8.3
 Section: web
 Architecture: aarch64-3.10
 Depends: ca-bundle, ttyd, wget-ssl
-Filename: mndw_0.8.2_aarch64-3.10.ipk
-Size: 6185467
-SHA256sum: a49e51555e751cf022d4a5bb66e2327db97773b0ce96e97fe8fb5c6df6cfeb9b
+Filename: mndw_0.8.3_aarch64-3.10.ipk
+Size: 6186115
+SHA256sum: f158d36641cd8ecab87683ffce5ee041c7b710041f8538d704c3451bced2e8c6
 Description: Modular plugin-based dashboard served by mndwd.
